@@ -1,2 +1,7 @@
 puts "this is mangorolls"
 puts "test commits"
+puts "inside???"
+puts "trying to test stuff still"
+puts " ok ok ok ok "
+puts "still testings???"
+puts " hoo hoo ha ha hee hee"
